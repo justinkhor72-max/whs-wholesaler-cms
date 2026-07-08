@@ -160,7 +160,7 @@ export default async function ProductDetail({
           <div className="flex flex-col gap-4 sm:flex-row">
 
             <a
-              href={`https://wa.me/${settings.whatsapp}?text=Hi, I am interested in ${product.name} (${product.product_code})`}
+              href={`https://wa.me/${settings?.email ?? ""}?text=Hi, I am interested in ${product.name} (${product.product_code})`}
               target="_blank"
               className="rounded-lg bg-green-600 px-6 py-3 text-white"
             >
@@ -168,7 +168,7 @@ export default async function ProductDetail({
             </a>
 
             <a
-              href={`mailto:${settings.email}?subject=Product Inquiry - ${product.name}&body=Hello,%0D%0A%0D%0AI am interested in the following product:%0D%0A%0D%0AProduct: ${product.name}%0D%0AProduct Code: ${product.product_code}%0D%0A%0D%0APlease provide more information.%0D%0A`}
+              href={`mailto:${settings?.email ?? ""}?subject=Product Inquiry - ${product.name}&body=Hello,%0D%0A%0D%0AI am interested in the following product:%0D%0A%0D%0AProduct: ${product.name}%0D%0AProduct Code: ${product.product_code}%0D%0A%0D%0APlease provide more information.%0D%0A`}
               className="rounded-lg border px-6 py-3"
             >
               Email Inquiry

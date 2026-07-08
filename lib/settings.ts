@@ -7,10 +7,15 @@ export async function getSettings() {
   const { data, error } = await supabase
     .from("settings")
     .select("*")
-    .single();
+    .maybeSingle();
 
   if (error) {
     console.error(error);
+    return null;
+  }
+
+  if (!data) {
+    console.warn("Settings record not found.");
     return null;
   }
 
