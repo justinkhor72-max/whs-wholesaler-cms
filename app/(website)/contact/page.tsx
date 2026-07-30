@@ -29,7 +29,7 @@ export default function ContactPage() {
             </h2>
 
             <p className="text-gray-600">
-              +612-476 1545
+              +6012-476 1545
             </p>
           </div>
 
