@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Learn more about WHS Wholesalers Sdn. Bhd., a trusted Malaysian food and beverage wholesale supplier.",
+    "Learn more about MAXSALES F&B SDN BHD, a trusted Malaysian food and beverage wholesale supplier.",
 };
 
 export default function AboutPage() {
@@ -16,11 +16,11 @@ export default function AboutPage() {
       <section className="mb-16">
 
         <h1 className="text-4xl font-bold mb-4">
-          About WHS Wholesalers Sdn. Bhd.
+          About MAXSALES F&B SDN BHD
         </h1>
 
         <p className="text-lg text-gray-600 max-w-3xl">
-          WHS Wholesalers Sdn. Bhd. is a trusted wholesale supplier
+          MAXSALES F&B SDN BHD is a trusted wholesale supplier
           based in Bukit Mertajam, Pulau Pinang. We are committed
           to providing quality products and reliable service to
           retailers, distributors, and business partners locally

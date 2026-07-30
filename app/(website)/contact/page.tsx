@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Contact WHS Wholesalers Sdn. Bhd. for wholesale enquiries, product information, partnerships and export opportunities.",
+    "Contact MAXSALES F&B SDN BHD for wholesale enquiries, product information, partnerships and export opportunities.",
 };
 
 export default function ContactPage() {
@@ -29,7 +29,7 @@ export default function ContactPage() {
             </h2>
 
             <p className="text-gray-600">
-              +604-554 1546
+              +612-476 1545
             </p>
           </div>
 
@@ -56,7 +56,7 @@ export default function ContactPage() {
               href="mailto:whslong@yahoo.com"
               className="text-blue-600"
             >
-              whslong@yahoo.com
+              khorhungleng@gmail.com
             </a>
           </div>
 
@@ -66,8 +66,8 @@ export default function ContactPage() {
             </h2>
 
             <p className="text-gray-600">
-              5777, Jalan Seladang 1,
-              Taman Selamat,
+              14, Lorong Impian 3,
+              Taman Impian,
               14000 Bukit Mertajam,
               Pulau Pinang
             </p>
@@ -78,7 +78,7 @@ export default function ContactPage() {
         <div>
 
           <iframe
-            src="https://maps.google.com/maps?q=5777%20Jalan%20Seladang%201%20Taman%20Selamat%20Bukit%20Mertajam&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            src="https://www.google.com/maps/embed?pb=!4v1785394373478!6m8!1m7!1sgseJWLVKxbqvyyYyhgmzlg!2m2!1d5.316054251245033!2d100.479321423868!3f14.772873563218386!4f-0.6149425287356394!5f0.4000000000000002"
             className="h-[300px] w-full rounded-xl border md:h-[400px]"
           />
 
