@@ -16,7 +16,7 @@ Promise<MetadataRoute.Sitemap> {
       .eq("is_active", true);
 
   const baseUrl =
-    "https://whs-wholesaler.vercel.app";
+    "https://maxsales.com.my";
 
   const routes = [
 

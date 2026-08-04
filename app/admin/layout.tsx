@@ -27,7 +27,7 @@ export default async function AdminLayout({
       <aside className="w-full border-b bg-gray-900 p-6 text-white md:w-64 md:border-r md:border-b-0">
 
         <h2 className="mb-8 text-2xl font-bold">
-          WHS Admin
+          Maxsales Admin
         </h2>
 
         <nav className="flex flex-col gap-4">

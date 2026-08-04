@@ -53,7 +53,7 @@ export default function ContactPage() {
             </h2>
 
             <a
-              href="mailto:whslong@yahoo.com"
+              href="mailto:khorhungleng@gmail.com"
               className="text-blue-600"
             >
               khorhungleng@gmail.com

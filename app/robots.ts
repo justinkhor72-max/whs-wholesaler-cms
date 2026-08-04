@@ -13,7 +13,7 @@ export default function robots(): MetadataRoute.Robots {
     },
 
     sitemap:
-      "https://whs-wholesaler.vercel.app/sitemap.xml",
+      "https://maxsales.com.my/sitemap.xml",
 
   };
 

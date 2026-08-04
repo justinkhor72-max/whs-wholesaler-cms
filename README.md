@@ -1,4 +1,4 @@
-# WHS Wholesalers CMS
+# Maxsales F&B Wholesalers CMS
 
 A modern wholesale website and content management system (CMS) built with **Next.js 16**, **Supabase**, **TypeScript**, and **Tailwind CSS**.
 

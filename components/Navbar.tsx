@@ -46,7 +46,7 @@ export default async function Navbar() {
           <span className="text-2xl font-bold">
 
             {settings?.company_name ||
-              "WHS Wholesalers"}
+              "Maxsales F&B Sdn Bhd"}
 
           </span>
 

@@ -174,7 +174,7 @@ export default function ProductForm() {
             packaging,
 
             inquiry_email:
-              "whslong@yahoo.com",
+              "khorhungleng@gmail.com",
 
             category_id:
               categoryId,

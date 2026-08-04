@@ -11,48 +11,52 @@ const defaultUrl = process.env.VERCEL_URL
 
 export const metadata: Metadata = {
 
-  metadataBase: new URL("https://whs-wholesaler.vercel.app"),
+  metadataBase: new URL("https://www.maxsales.com.my/"),
 
   title: {
-    default: "WHS Wholesalers | Malaysia Food & Beverage Wholesale Supplier",
-    template: "%s | WHS Wholesalers",
+    default: "MAXSALES F&B SDN BHD | Malaysia Food & Beverage Wholesale Supplier",
+    template: "%s | MAXSALES F&B SDN BHD",
   },
 
   description:
-    "WHS Wholesalers Sdn. Bhd. is a trusted Malaysian wholesale supplier providing beverages, frozen food, grocery products and FMCG solutions for retailers, distributors and international partners.",
+    "MAXSALES F&B SDN BHD is a trusted Malaysian wholesale supplier of food, beverages, snacks, household, and personal care products, serving retailers and business partners nationwide.",
 
   keywords: [
-    "Malaysia wholesaler",
-    "Food wholesaler",
-    "Beverage wholesaler",
-    "Frozen food supplier",
-    "Wholesale Malaysia",
-    "FMCG distributor",
+    "MAXSALES F&B SDN BHD",
+    "Malaysia wholesale supplier",
+    "Malaysia food wholesaler",
+    "Malaysia beverage wholesaler",
+    "Frozen food supplier Malaysia",
+    "Snack wholesaler Malaysia",
+    "Household products wholesaler",
+    "Personal care wholesaler",
+    "FMCG distributor Malaysia",
+    "Food and beverage distributor",
     "Bulk food supplier",
-    "WHS Wholesalers",
+    "Wholesale products Malaysia",
   ],
 
   authors: [
     {
-      name: "WHS Wholesalers Sdn. Bhd.",
+      name: "MAXSALES F&B SDN BHD",
     },
   ],
 
-  creator: "WHS Wholesalers",
+  creator: "Justin Khor",
 
-  publisher: "WHS Wholesalers",
+  publisher: "MAXSALES F&B SDN BHD",
 
   openGraph: {
 
     title:
-      "WHS Wholesalers | Malaysia Food & Beverage Wholesale Supplier",
+      "MAXSALES F&B SDN BHD",
 
     description:
-      "Supplying quality beverages, frozen food and grocery products to retailers, distributors and business partners.",
+      "Trusted Malaysian wholesale supplier of food, beverages, snacks, household and personal care products.",
 
-    url: "https://whs-wholesaler.vercel.app",
+    url: "https://www.maxsales.com.my/",
 
-    siteName: "WHS Wholesalers",
+    siteName: "MAXSALES F&B SDN BHD",
 
     locale: "en_MY",
 
@@ -64,7 +68,7 @@ export const metadata: Metadata = {
         url: "/opengraph-image.png",
         width: 1200,
         height: 630,
-        alt: "WHS Wholesalers",
+        alt: "MAXSALES F&B SDN BHD",
       },
 
     ],
@@ -76,10 +80,10 @@ export const metadata: Metadata = {
     card: "summary_large_image",
 
     title:
-      "WHS Wholesalers",
+      "MAXSALES F&B SDN BHD",
 
     description:
-      "Malaysia Food & Beverage Wholesale Supplier",
+      "Trusted Malaysian wholesale supplier.",
 
     images: [
       "/twitter-image.png",
