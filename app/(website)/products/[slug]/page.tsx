@@ -175,7 +175,7 @@ export default async function ProductDetail({
             <div className="flex flex-col gap-4 sm:flex-row">
 
               <a
-                href={`https://wa.me/${settings?.email ?? ""}?text=Hi, I am interested in ${product.name} (${product.product_code})`}
+                href={`https://wa.me/${settings?.whatsapp ?? ""}?text=Hi, I am interested in ${product.name} (${product.product_code})`}
                 target="_blank"
                 className="rounded-lg bg-green-600 px-6 py-3 text-white"
               >

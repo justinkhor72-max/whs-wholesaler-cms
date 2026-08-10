@@ -18,7 +18,7 @@ export default function ContactCTA() {
         <div className="flex justify-center gap-4">
 
           <a
-            href="https://wa.me/60124761545"
+            href="https://wa.me/60125297324"
             target="_blank"
             className="rounded-lg bg-green-600 px-6 py-3 text-white"
           >
